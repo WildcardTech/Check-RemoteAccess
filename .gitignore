@@ -1,0 +1,12 @@
+# Audit output & logs
+*Audit*.txt
+*.log
+*.csv
+*.html
+*.json
+
+# Windows & editor artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
